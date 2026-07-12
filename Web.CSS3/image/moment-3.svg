@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">Penalty save</title>
+  <desc id="d">A goalkeeper diving to make a save in front of the goal net</desc>
+  <rect width="400" height="300" fill="#0a2b20"/>
+  <rect x="60" y="60" width="280" height="140" fill="none" stroke="#f5f1e6" stroke-width="4"/>
+  <g stroke="#f5f1e6" stroke-width="1" opacity="0.5">
+    <line x1="80" y1="60" x2="80" y2="200"/><line x1="120" y1="60" x2="120" y2="200"/>
+    <line x1="160" y1="60" x2="160" y2="200"/><line x1="200" y1="60" x2="200" y2="200"/>
+    <line x1="240" y1="60" x2="240" y2="200"/><line x1="280" y1="60" x2="280" y2="200"/>
+    <line x1="320" y1="60" x2="320" y2="200"/>
+  </g>
+  <g stroke="#c9a227" stroke-width="7" fill="none" stroke-linecap="round">
+    <line x1="150" y1="150" x2="200" y2="130"/>
+    <line x1="150" y1="150" x2="115" y2="115"/>
+    <line x1="150" y1="150" x2="140" y2="185"/>
+  </g>
+  <circle cx="155" cy="140" r="15" fill="#c9a227"/>
+  <circle cx="260" cy="120" r="10" fill="#f5f1e6"/>
+</svg>

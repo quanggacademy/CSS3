@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="t d">
+  <title id="t">Street food stalls</title>
+  <desc id="d">A row of striped market tents selling food near the stadium</desc>
+  <rect width="400" height="260" fill="#0a2b20"/>
+  <g>
+    <polygon points="40,140 100,140 90,80 50,80" fill="#c9a227"/>
+    <polygon points="150,140 210,140 200,80 160,80" fill="#f5f1e6"/>
+    <polygon points="260,140 320,140 310,80 270,80" fill="#c9a227"/>
+  </g>
+  <rect x="40" y="140" width="60" height="60" fill="#123a2b"/>
+  <rect x="150" y="140" width="60" height="60" fill="#123a2b"/>
+  <rect x="260" y="140" width="60" height="60" fill="#123a2b"/>
+</svg>

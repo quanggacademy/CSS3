@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="t d">
+  <title id="t">Flag wall</title>
+  <desc id="d">Rows of small triangular pennant flags strung above a plaza</desc>
+  <rect width="400" height="260" fill="#123a2b"/>
+  <path d="M0,60 Q200,20 400,60" stroke="#f5f1e6" stroke-width="3" fill="none"/>
+  <g fill="#c9a227">
+    <polygon points="30,60 55,60 42,100"/>
+    <polygon points="90,58 115,58 102,100"/>
+    <polygon points="150,58 175,58 162,100"/>
+    <polygon points="210,58 235,58 222,100"/>
+    <polygon points="270,58 295,58 282,100"/>
+    <polygon points="330,60 355,60 342,100"/>
+  </g>
+</svg>

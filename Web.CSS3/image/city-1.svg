@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="t d">
+  <title id="t">Fan zone big screen</title>
+  <desc id="d">A large public screen surrounded by a cheering crowd in a city square</desc>
+  <rect width="400" height="260" fill="#10151b"/>
+  <rect x="60" y="40" width="280" height="140" fill="#0f3d2e" stroke="#c9a227" stroke-width="4"/>
+  <circle cx="200" cy="110" r="26" fill="#f5f1e6"/>
+  <g fill="#f5f1e6" opacity="0.9">
+    <circle cx="80" cy="220" r="10"/><circle cx="110" cy="215" r="10"/><circle cx="140" cy="222" r="10"/>
+    <circle cx="170" cy="212" r="10"/><circle cx="200" cy="220" r="10"/><circle cx="230" cy="212" r="10"/>
+    <circle cx="260" cy="222" r="10"/><circle cx="290" cy="215" r="10"/><circle cx="320" cy="220" r="10"/>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" role="img" aria-labelledby="t d">
+  <title id="t">Floodlit stadium at night</title>
+  <desc id="d">Stylized stadium bowl under four floodlight towers with a packed crowd</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10151b"/>
+      <stop offset="100%" stop-color="#0f3d2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#c9a227" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c9a227" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="340" fill="url(#sky)"/>
+  <rect width="500" height="340" fill="url(#glow)"/>
+  <!-- floodlight towers -->
+  <g stroke="#c9a227" stroke-width="4">
+    <line x1="40" y1="300" x2="55" y2="60"/>
+    <line x1="460" y1="300" x2="445" y2="60"/>
+    <line x1="150" y1="300" x2="160" y2="90"/>
+    <line x1="350" y1="300" x2="340" y2="90"/>
+  </g>
+  <g fill="#f5f1e6">
+    <rect x="35" y="45" width="40" height="16" rx="2"/>
+    <rect x="425" y="45" width="40" height="16" rx="2"/>
+    <rect x="140" y="76" width="40" height="16" rx="2"/>
+    <rect x="320" y="76" width="40" height="16" rx="2"/>
+  </g>
+  <!-- stadium bowl -->
+  <ellipse cx="250" cy="330" rx="230" ry="70" fill="#0a2b20"/>
+  <ellipse cx="250" cy="320" rx="200" ry="58" fill="#0f3d2e" stroke="#c9a227" stroke-width="3"/>
+  <ellipse cx="250" cy="320" rx="140" ry="36" fill="#123a2b"/>
+  <!-- crowd dots -->
+  <g fill="#f5f1e6" opacity="0.85">
+    <circle cx="120" cy="300" r="2.5"/><circle cx="135" cy="296" r="2.5"/><circle cx="150" cy="293" r="2.5"/>
+    <circle cx="165" cy="290" r="2.5"/><circle cx="180" cy="288" r="2.5"/><circle cx="200" cy="286" r="2.5"/>
+    <circle cx="220" cy="285" r="2.5"/><circle cx="250" cy="284" r="2.5"/><circle cx="280" cy="285" r="2.5"/>
+    <circle cx="300" cy="286" r="2.5"/><circle cx="320" cy="288" r="2.5"/><circle cx="335" cy="290" r="2.5"/>
+    <circle cx="350" cy="293" r="2.5"/><circle cx="365" cy="296" r="2.5"/><circle cx="380" cy="300" r="2.5"/>
+  </g>
+  <circle cx="250" cy="322" r="10" fill="#f5f1e6" stroke="#0a2b20" stroke-width="2"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">Corner kick</title>
+  <desc id="d">A player about to strike the ball from the corner flag with the pitch line curving away</desc>
+  <rect width="400" height="300" fill="#123a2b"/>
+  <path d="M0,0 A 400,400 0 0 1 400,0" fill="none" stroke="#f5f1e6" stroke-width="3" opacity="0.6"/>
+  <line x1="360" y1="10" x2="360" y2="60" stroke="#c9a227" stroke-width="4"/>
+  <polygon points="360,10 390,20 360,30" fill="#c9a227"/>
+  <circle cx="300" cy="150" r="16" fill="#f5f1e6"/>
+  <g stroke="#f5f1e6" stroke-width="6" fill="none" stroke-linecap="round">
+    <line x1="300" y1="166" x2="300" y2="220"/>
+    <line x1="300" y1="180" x2="270" y2="200"/>
+    <line x1="300" y1="180" x2="330" y2="145"/>
+    <line x1="300" y1="220" x2="280" y2="260"/>
+    <line x1="300" y1="220" x2="320" y2="255"/>
+  </g>
+  <circle cx="150" cy="180" r="9" fill="#c9a227"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">Trophy lift</title>
+  <desc id="d">A team captain raising the tournament trophy above the crowd</desc>
+  <rect width="400" height="300" fill="#0f3d2e"/>
+  <g fill="none" stroke="#c9a227" stroke-width="2" opacity="0.4">
+    <circle cx="50" cy="50" r="5"/><circle cx="90" cy="40" r="5"/><circle cx="130" cy="55" r="5"/>
+    <circle cx="270" cy="45" r="5"/><circle cx="310" cy="55" r="5"/><circle cx="350" cy="40" r="5"/>
+  </g>
+  <g stroke="#f5f1e6" stroke-width="6" fill="none" stroke-linecap="round">
+    <line x1="200" y1="170" x2="200" y2="230"/>
+    <line x1="200" y1="180" x2="180" y2="230"/>
+    <line x1="200" y1="180" x2="220" y2="230"/>
+    <line x1="200" y1="170" x2="185" y2="100"/>
+    <line x1="200" y1="170" x2="215" y2="100"/>
+  </g>
+  <path d="M180,60 Q200,40 220,60 L216,90 L184,90 Z" fill="#c9a227"/>
+  <rect x="192" y="90" width="16" height="10" fill="#c9a227"/>
+  <ellipse cx="200" cy="103" rx="14" ry="4" fill="#c9a227"/>
+</svg>

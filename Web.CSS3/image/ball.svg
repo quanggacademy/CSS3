@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="t d">
+  <title id="t">Football on a pitch</title>
+  <desc id="d">A classic black and white football resting on green grass</desc>
+  <rect width="300" height="300" fill="#f5f1e6"/>
+  <rect y="220" width="300" height="80" fill="#0f3d2e"/>
+  <circle cx="150" cy="150" r="90" fill="#f5f1e6" stroke="#10151b" stroke-width="4"/>
+  <g fill="#10151b">
+    <polygon points="150,95 172,112 163,140 137,140 128,112"/>
+    <polygon points="150,205 128,188 137,160 163,160 172,188"/>
+    <polygon points="90,140 108,120 90,150 108,180 90,160"/>
+  </g>
+  <g stroke="#10151b" stroke-width="2" fill="none">
+    <path d="M150,95 L108,120 M150,95 L172,112 M172,188 L150,205 M108,180 L150,205 M90,150 L108,120 M90,150 L108,180"/>
+  </g>
+</svg>

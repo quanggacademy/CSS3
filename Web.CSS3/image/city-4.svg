@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-labelledby="t d">
+  <title id="t">Night train to the stadium</title>
+  <desc id="d">City skyline silhouette with a train line leading toward a floodlit stadium</desc>
+  <rect width="400" height="260" fill="#10151b"/>
+  <g fill="#0f3d2e">
+    <rect x="20" y="150" width="30" height="70"/>
+    <rect x="60" y="120" width="30" height="100"/>
+    <rect x="100" y="160" width="30" height="60"/>
+    <rect x="140" y="100" width="30" height="120"/>
+  </g>
+  <circle cx="320" cy="120" r="30" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <line x1="0" y1="220" x2="400" y2="220" stroke="#f5f1e6" stroke-width="3"/>
+</svg>

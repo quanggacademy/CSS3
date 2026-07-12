@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t d">
+  <title id="t">Goal celebration</title>
+  <desc id="d">A player running with arms raised after scoring, crowd in the background</desc>
+  <rect width="400" height="300" fill="#0f3d2e"/>
+  <rect y="230" width="400" height="70" fill="#0a2b20"/>
+  <g fill="none" stroke="#c9a227" stroke-width="3" opacity="0.5">
+    <circle cx="60" cy="60" r="6"/><circle cx="100" cy="45" r="6"/><circle cx="140" cy="55" r="6"/>
+    <circle cx="260" cy="50" r="6"/><circle cx="300" cy="60" r="6"/><circle cx="340" cy="48" r="6"/>
+  </g>
+  <g stroke="#f5f1e6" stroke-width="6" fill="none" stroke-linecap="round">
+    <line x1="200" y1="150" x2="200" y2="210"/>
+    <line x1="200" y1="150" x2="165" y2="110"/>
+    <line x1="200" y1="150" x2="235" y2="110"/>
+    <line x1="200" y1="210" x2="180" y2="245"/>
+    <line x1="200" y1="210" x2="222" y2="245"/>
+  </g>
+  <circle cx="200" cy="130" r="18" fill="#f5f1e6"/>
+  <circle cx="120" cy="200" r="8" fill="#f5f1e6"/>
+</svg>
